@@ -10,7 +10,7 @@
 ###
 
 <div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:maurodesouz?theme=gelbooru&padding=7&scale=2&align=top&pixelated=1&darkmode=auto"  />
+  <img data-importer="profile-views" src="https://count.getloli.com/@:maurodesouz?theme=gelbooru&padding=7&offset=1&scale=2&align=top&pixelated=1&darkmode=auto"  />
 </div>
 
 ###
