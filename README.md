@@ -27,7 +27,6 @@
 ###
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="300" src="https://media.discordapp.net/attachments/1565404197170577429/1578160279760543937/wallpaper.gif?ex=6b132fcb&is=6b11de4b&hm=a1d6eb43be93af9507a0d2f6d9b4a8ed60cdab789cce8788d0c68e724605b7dc"  />
 </div>
 
 ###
